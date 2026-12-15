@@ -1,0 +1,64 @@
+{
+  "preset": "full",
+  "datasets": [
+    "balance-scale",
+    "vehicle",
+    "vowel",
+    "mfeat-morphological",
+    "segment",
+    "mfeat-fourier"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "noise_levels": [
+    0.0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "train_sizes": [
+    150,
+    300
+  ],
+  "grid": [
+    [
+      1,
+      null
+    ],
+    [
+      5,
+      null
+    ],
+    [
+      15,
+      null
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      15,
+      6
+    ]
+  ],
+  "methods": [
+    "cart_standard",
+    "cart_tuned",
+    "cart_custom_tuned",
+    "smooth_no_eta_tuned",
+    "smooth_oracle_eta_tuned"
+  ],
+  "sklearn_version": "1.4.1.post1",
+  "numpy_version": "1.26.4",
+  "pandas_version": "2.1.4",
+  "python_version": "3.12.3",
+  "note": "OpenML CC18 subset; fresh stratified splits; clean test; known eta is oracle only"
+}
